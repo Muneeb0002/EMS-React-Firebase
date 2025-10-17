@@ -1,0 +1,31 @@
+.parent {
+    height: 450px;
+    width: 600px;
+    margin-top: 80px;
+    margin-left: 360px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 17px;
+    display: flex;
+}
+
+.HeadingSection {
+    width: 220px;
+    height: 100%;
+    background: #EB5757;
+    background: -webkit-linear-gradient(to right, #000000, #EB5757);
+    background: linear-gradient(to right, #000000, #EB5757);
+    border-top-left-radius: 17px;
+    border-bottom-left-radius: 17px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.FormSection {
+    padding-top: 20px;
+    padding-left: 40px;
+    width: 330px;
+    text-align: center;
+}
